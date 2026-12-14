@@ -1,0 +1,41 @@
+PythonFaz Intelligent Media Automation
+Version: 2.1 - Professional Portfolio Edition
+Automated Regression Test Report
+Execution date: 2026-12-14 19:42:29
+Python version: 3.12.0
+Command: python -W error::SyntaxWarning -m unittest discover -s tests -v
+======================================================================
+
+test_compile (test_local.Local.test_compile) ... ok
+test_key (test_local.Local.test_key) ... ok
+test_menu (test_local.Local.test_menu) ... ok
+test_menu_exit (test_local.Local.test_menu_exit) ... ok
+test_targets (test_local.Local.test_targets) ... ok
+test_time (test_local.Local.test_time) ... ok
+test_upload_cancel (test_local.Local.test_upload_cancel) ... ok
+test_upload_confirm (test_local.Local.test_upload_confirm) ... ok
+test_cache_cancel (test_privacy.Privacy.test_cache_cancel) ... ok
+test_cache_confirm (test_privacy.Privacy.test_cache_confirm) ... ok
+test_cleanup_cancel (test_privacy.Privacy.test_cleanup_cancel) ... ok
+test_cleanup_confirm (test_privacy.Privacy.test_cleanup_confirm) ... ok
+test_config_inventory (test_privacy.Privacy.test_config_inventory) ... ok
+test_dispatch (test_privacy.Privacy.test_dispatch) ... ok
+test_empty_credentials (test_privacy.Privacy.test_empty_credentials) ... ok
+test_module_count (test_privacy.Privacy.test_module_count) ... ok
+test_no_common_secret_patterns (test_privacy.Privacy.test_no_common_secret_patterns) ... ok
+test_private_defaults (test_privacy.Privacy.test_private_defaults) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.327s
+
+OK
+
+  ⚠️  Isso vai apagar 1 arquivo(s) de input\.
+  Cancelado.
+
+  ⚠️  Isso vai apagar 1 arquivo(s) de output\.
+  ✅ output\ limpa.
+
+======================================================================
+Exit code: 0
+Status: PASSED
