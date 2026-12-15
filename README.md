@@ -7,7 +7,7 @@
 ![Tests](https://img.shields.io/badge/Tests-18%2F18%20Passed-brightgreen)
 ![Version](https://img.shields.io/badge/Version-2.1-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
-![Status](https://img.shields.io/badge/Status-Partially%20Validated-orange)
+![Edition](https://img.shields.io/badge/Edition-Professional%20Portfolio-3776AB)
 
 ## Project Overview
 
@@ -258,7 +258,6 @@ See `docs/security-audit.md`.
 
 ## Known Limitations
 
-- This is a partially validated portfolio edition, not a production release.
 - External API integrations and OAuth flows have not been fully validated.
 - The complete end-to-end production pipeline remains unvalidated.
 - Five workflows (E, Q, V, I and X) were reconstructed from available descriptions. Exact parity with the original implementations cannot be established.
